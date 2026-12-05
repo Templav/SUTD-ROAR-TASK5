@@ -2,3 +2,4 @@
 
 - **2026-12-05 17:04** — Completed 200-step ACT sanity test on ALOHA (mem_gb=2.09); verified lerobot 0.7.1
 - **2026-12-05 17:22** — Configured HTTPS remotes and verified dual-repo logging
+- **2026-12-05 17:22** — Configured HTTPS remotes (personal=Templav, group=YeetusChungus) and verified dual-repo logging
