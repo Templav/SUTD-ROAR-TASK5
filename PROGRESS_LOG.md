@@ -5,3 +5,4 @@
 - **2026-12-05 17:22** — Configured HTTPS remotes (personal=Templav, group=YeetusChungus) and verified dual-repo logging
 - **2026-12-05 17:26** — Started weekend_queue.sh (ACT + Diffusion 50k steps each) in tmux task5_weekend with VRAM logging
 - **2026-12-06 06:32** — Verified 200-step ACT with --dataset.video_backend=pyav (mem_gb=2.09); launched weekend_queue.sh in tmux task5_weekend
+- **2026-12-06 06:57** — ACT 50k run at ~70% (~35k steps), running faster than expected with pyav
