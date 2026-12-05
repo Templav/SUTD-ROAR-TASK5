@@ -7,3 +7,4 @@
 - **2026-12-06 06:32** — Verified 200-step ACT with --dataset.video_backend=pyav (mem_gb=2.09); launched weekend_queue.sh in tmux task5_weekend
 - **2026-12-06 06:57** — ACT 50k run at ~70% (~35k steps), running faster than expected with pyav
 - **2026-12-06 06:59** — ACT 50k training reached rollout evaluation (400-step episode cap); moving toward Diffusion Policy
+- **2026-12-06 07:29** — Install diffusers, add run_aloha_queue.sh and task5_auto_logger.sh, update logs and README
