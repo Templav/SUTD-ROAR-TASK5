@@ -1,0 +1,6 @@
+=== TASK 5 INCIDENT & CRASH LOG ===
+[01] Step 18,383 ACT crash: RuntimeError: decode_av_frame (torchcodec). Fix: --dataset.video_backend=pyav.
+[02] CLI flag error: unrecognized arguments: --eval_freq=0 (lerobot 0.7.1 uses env_eval_freq). Fix: removed --eval_freq=0.
+[03] Diffusion Policy init crash (2026-12-06 07:05): ImportError: 'diffusers' is required. Fix: pip install -e ".[diffusion]".
+[04] Shared workstation isolation: set HF_HOME=~/sprint_dec26/hf_cache, --save_freq=25000, local git user Templav.
+[2026-12-06 07:44] Diffusion Policy crashed at step 9081: RuntimeError: Event device type CUDA does not match blocking stream's device type CPU. Fix: relaunch with --num_workers=0.
