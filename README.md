@@ -44,7 +44,7 @@ This benchmark compares task-specific visuomotor policies against fine-tuned Vis
 | Policy | Suite | Steps | Peak VRAM | Throughput | Metrics / Rollout Result | Status |
 | :--- | :--- | :---: | :---: | :---: | :--- | :---: |
 | **ACT** | `AlohaInsertion-v0` | 50,000 | `2.09 GB` | `~25.1 step/s` | `loss: 0.058` at 50K; `22.0%` (`11/50`) at 40K | Done |
-| **Diffusion Policy** | `AlohaInsertion-v0` | 50,000 | `~8.57 GB` | `~12.1 step/s` | 263M params, `pyav` backend (~99% GPU util) | Running |
+| **Diffusion Policy** | `AlohaInsertion-v0` | 50,000 | `6.29 GB` (`11.80 GB` sys peak) | `7.75 step/s` | 263M params, `pyav` backend, `--num_workers=0` (`12.0%` 50-ep success) | Completed |
 | **SmolVLA** | LIBERO | Planned | TBD | TBD | Queued after ALOHA runs | Queued |
 | **pi0.5 (LoRA)** | LIBERO | Planned | TBD | TBD | Queued in `openpi` env | Queued |
 

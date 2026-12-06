@@ -9,3 +9,4 @@
 - **2026-12-06 06:59** — ACT 50k training reached rollout evaluation (400-step episode cap); moving toward Diffusion Policy
 - **2026-12-06 07:29** — Install diffusers, add run_aloha_queue.sh and task5_auto_logger.sh, update logs and README
 - **2026-12-06 07:39** — Add ACT 50k configs, curated incident logs, and sample rollout video to portfolio
+- [2026-12-06] Completed Diffusion Policy 50K training on AlohaInsertion-v0 (1:47:35, 7.75 step/s, final loss 0.112, 6.29 GB PyTorch VRAM / 11.80 GB sys peak) and 50-episode evaluation (12.0% success [6/50], avg_sum_reward 158.94, avg_max_reward 1.68).
